@@ -1,0 +1,9 @@
+# Libraries only this plugin uses; everything else comes from the uxm catalog.
+
+[versions]
+gson = "2.14.0"
+lettuce-core = "7.6.0.RELEASE"
+
+[libraries]
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+lettuce-core = { module = "io.lettuce:lettuce-core", version.ref = "lettuce-core" }

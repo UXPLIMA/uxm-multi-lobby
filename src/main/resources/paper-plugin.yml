@@ -1,0 +1,50 @@
+name: uxmMultiLobby
+version: '${version}'
+main: com.uxplima.multilobby.bootstrap.MultiLobbyPlugin
+api-version: '26.2'
+authors: ['UXPLIMA']
+description: 'A menu of the other lobbies, with live counts and load balancing.'
+website: 'https://www.uxplima.com'
+folia-supported: true
+
+dependencies:
+  server:
+    floodgate:
+      load: BEFORE
+      required: false
+    Geyser-Spigot:
+      load: BEFORE
+      required: false
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    mcMMO:
+      load: BEFORE
+      required: false
+
+permissions:
+  uxmmultilobby.language:
+    description: 'Read this plugin in a language of your own.'
+    default: true
+  uxmmultilobby.admin.language:
+    description: Set or clear the language another player reads
+    default: op
+  uxmmultilobby.use:
+    description: Open the lobby window and travel to a lobby you may enter
+    default: true
+
+  uxmmultilobby.admin.*:
+    description: Everything an operator does with this plugin
+    default: op
+  uxmmultilobby.admin.doctor:
+    description: Ask how this plugin is
+    default: op
+  uxmmultilobby.admin.version:
+    description: Read the version this server runs
+    default: op
+  uxmmultilobby.admin.reload:
+    description: Read the configuration and the lobbies again
+    default: op
