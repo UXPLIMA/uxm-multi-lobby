@@ -12,10 +12,7 @@ import com.uxplima.uxmlib.command.annotation.annotations.Permission;
 import com.uxplima.uxmlib.command.annotation.annotations.PlayerOnly;
 import com.uxplima.uxmlib.command.annotation.annotations.Subcommand;
 
-@FromConfig(
-        value = QuickLobbyCommand.KEY,
-        fallbackName = "quicklobby",
-        description = "Join the lobby with the most room")
+@FromConfig(value = QuickLobbyCommand.KEY, fallbackName = "quicklobby", description = "Join the emptiest lobby")
 @Permission("uxmmultilobby.use")
 public final class QuickLobbyCommand {
 
